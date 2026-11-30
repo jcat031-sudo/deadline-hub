@@ -4,7 +4,7 @@ import { downloadTextFile } from "../utils/download";
 import { toDateInputValue } from "../utils/date";
 import CourseForm from "../components/CourseForm";
 import { ChevronRight, PlusIcon, TrashIcon } from "../components/icons";
-import type { Course, DeadlineType, NutritionTargets, WorkoutDay } from "../data/types";
+import type { Course, DeadlineType, NutritionTargets, StretchDef, WorkoutDay } from "../data/types";
 import { makeId } from "../utils/id";
 
 const DAYS: WorkoutDay[] = ["Push", "Pull", "Legs"];
@@ -22,10 +22,66 @@ export default function Settings() {
       <SemesterSettings />
       <CoursesSettings />
       <WorkoutProgramSettings />
+      <StretchSettings />
       <NutritionTargetSettings />
       <RewardSettings />
       <BackupSettings />
       <DangerZone />
+    </div>
+  );
+}
+
+function StretchSettings() {
+  const { data, updateStretchProgram, updateSettings } = useApp();
+  const stretches = data.stretchProgram;
+
+  function patchStretch(id: string, patch: Partial<Omit<StretchDef, "id">>) {
+    updateStretchProgram(stretches.map((s) => (s.id === id ? { ...s, ...patch } : s)));
+  }
+
+  function removeStretch(id: string) {
+    updateStretchProgram(stretches.filter((s) => s.id !== id));
+  }
+
+  function addStretch() {
+    updateStretchProgram([...stretches, { id: makeId(), name: "New stretch", seconds: 30 }]);
+  }
+
+  return (
+    <div className="settings-group">
+      <h3>Stretch routine</h3>
+      <div className="grouped-card" style={{ marginBottom: 12 }}>
+        <div className="settings-row">
+          <span className="settings-row__label">Transition between stretches</span>
+          <input
+            type="number"
+            value={data.settings.stretchTransitionSeconds}
+            onChange={(e) => updateSettings({ stretchTransitionSeconds: Number(e.target.value) })}
+          />
+        </div>
+      </div>
+      {stretches.map((s) => (
+        <div key={s.id} className="card" style={{ padding: 12 }}>
+          <div className="field">
+            <label>Name</label>
+            <input value={s.name} onChange={(e) => patchStretch(s.id, { name: e.target.value })} />
+          </div>
+          <div className="field">
+            <label>Hold (seconds)</label>
+            <input
+              type="number"
+              value={s.seconds}
+              onChange={(e) => patchStretch(s.id, { seconds: Number(e.target.value) })}
+            />
+          </div>
+          <button className="btn btn-danger btn-block" onClick={() => removeStretch(s.id)}>
+            <TrashIcon size={16} /> Remove
+          </button>
+        </div>
+      ))}
+      <button className="btn btn-secondary btn-block" onClick={addStretch}>
+        <PlusIcon size={16} /> Add stretch
+      </button>
     </div>
   );
 }

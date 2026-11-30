@@ -1,5 +1,5 @@
 import type { AppData } from "./types";
-import { SEED_COURSES, SEED_WORKOUT_PROGRAM, SEED_SETTINGS } from "./seed";
+import { SEED_COURSES, SEED_WORKOUT_PROGRAM, SEED_SETTINGS, SEED_STRETCH_PROGRAM } from "./seed";
 
 const STORAGE_KEY = "deadline-hub:data:v1";
 
@@ -13,6 +13,7 @@ function defaultData(): AppData {
     meals: [],
     nutritionLog: [],
     weightLog: [],
+    stretchProgram: SEED_STRETCH_PROGRAM,
     settings: SEED_SETTINGS,
   };
 }
@@ -34,6 +35,7 @@ function hydrate(data: Partial<AppData> | null | undefined): AppData {
     meals: d.meals ?? base.meals,
     nutritionLog: d.nutritionLog ?? base.nutritionLog,
     weightLog: d.weightLog ?? base.weightLog,
+    stretchProgram: d.stretchProgram ?? base.stretchProgram,
     settings: {
       ...base.settings,
       ...d.settings,

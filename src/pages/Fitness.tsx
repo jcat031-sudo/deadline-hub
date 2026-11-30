@@ -2,8 +2,9 @@ import SegmentedControl from "../components/SegmentedControl";
 import Gym from "./Gym";
 import Nutrition from "./Nutrition";
 import Weight from "./Weight";
+import Stretch from "./Stretch";
 
-export type FitnessSegment = "workout" | "nutrition" | "weight";
+export type FitnessSegment = "workout" | "nutrition" | "weight" | "stretch";
 
 export default function Fitness({
   segment,
@@ -21,11 +22,13 @@ export default function Fitness({
           { value: "workout", label: "Workout" },
           { value: "nutrition", label: "Nutrition" },
           { value: "weight", label: "Weight" },
+          { value: "stretch", label: "Stretch" },
         ]}
       />
       {segment === "workout" && <Gym />}
       {segment === "nutrition" && <Nutrition />}
       {segment === "weight" && <Weight />}
+      {segment === "stretch" && <Stretch />}
     </div>
   );
 }

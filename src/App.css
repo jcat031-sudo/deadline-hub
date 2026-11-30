@@ -1149,6 +1149,70 @@
   position: relative;
 }
 
+.stretch-running {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 0 8px;
+}
+
+.stretch-phase-label {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin: 0 0 10px;
+}
+
+.stretch-ring-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.stretch-ring-center {
+  position: absolute;
+  text-align: center;
+}
+
+.stretch-timer-number {
+  font-size: 56px;
+  font-weight: 800;
+  font-feature-settings: "tnum" 1;
+  line-height: 1;
+  margin: 0;
+  color: var(--text);
+}
+
+.stretch-name {
+  font-size: 20px;
+  font-weight: 750;
+  letter-spacing: -0.01em;
+  text-align: center;
+  padding: 0 16px;
+  margin: 2px 0 6px;
+}
+
+.stretch-progress-label {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin: 0 0 26px;
+  font-feature-settings: "tnum" 1;
+}
+
+.stretch-controls {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.stretch-controls .btn {
+  flex: 1;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

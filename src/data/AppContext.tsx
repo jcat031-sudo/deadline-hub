@@ -8,6 +8,7 @@ import type {
   NutritionLogEntry,
   ScrollLogEntry,
   Settings,
+  StretchDef,
   WorkoutDay,
   WorkoutProgram,
   WorkoutSession,
@@ -69,6 +70,8 @@ interface AppContextValue {
 
   upsertWeightEntry: (date: string, weight: number) => void;
   deleteWeightEntry: (id: string) => void;
+
+  updateStretchProgram: (program: StretchDef[]) => void;
 
   exportBackupString: () => string;
   importBackupString: (json: string) => void;
@@ -356,6 +359,10 @@ export function AppProvider({ children }: { children: ReactNode }) {
       setData((d) => ({ ...d, weightLog: d.weightLog.filter((w) => w.id !== id) }));
     }
 
+    function updateStretchProgram(program: StretchDef[]) {
+      setData((d) => ({ ...d, stretchProgram: program }));
+    }
+
     function exportBackupString() {
       return exportBackup(data);
     }
@@ -395,6 +402,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       deleteNutritionLogEntry,
       upsertWeightEntry,
       deleteWeightEntry,
+      updateStretchProgram,
       exportBackupString,
       importBackupString,
       resetAll,

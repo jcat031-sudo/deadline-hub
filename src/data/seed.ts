@@ -1,4 +1,4 @@
-import type { Course, WorkoutProgram, Settings } from "./types";
+import type { Course, WorkoutProgram, Settings, StretchDef } from "./types";
 
 export const SEED_COURSES: Course[] = [
   {
@@ -163,4 +163,25 @@ export const SEED_SETTINGS: Settings = {
     carbs: 500,
     fat: 100,
   },
+  stretchTransitionSeconds: 3,
 };
+
+export const SEED_STRETCH_PROGRAM: StretchDef[] = [
+  { id: "stretch-1", name: "(L) Neck side stretch", seconds: 30 },
+  { id: "stretch-2", name: "(R) Neck side stretch", seconds: 30 },
+  { id: "stretch-3", name: "(L) Cross-body shoulder", seconds: 30 },
+  { id: "stretch-4", name: "(R) Cross-body shoulder", seconds: 30 },
+  { id: "stretch-5", name: "(L) Overhead triceps", seconds: 30 },
+  { id: "stretch-6", name: "(R) Overhead triceps", seconds: 30 },
+  { id: "stretch-7", name: "Doorway chest stretch", seconds: 60 },
+  { id: "stretch-8", name: "Cat-cow spinal stretch", seconds: 60 },
+  { id: "stretch-9", name: "(L) Standing quad stretch", seconds: 30 },
+  { id: "stretch-10", name: "(R) Standing quad stretch", seconds: 30 },
+  { id: "stretch-11", name: "Standing hamstring fold", seconds: 60 },
+  { id: "stretch-12", name: "(L) Hip flexor lunge", seconds: 30 },
+  { id: "stretch-13", name: "(R) Hip flexor lunge", seconds: 30 },
+  { id: "stretch-14", name: "(L) Figure-4 glute stretch", seconds: 30 },
+  { id: "stretch-15", name: "(R) Figure-4 glute stretch", seconds: 30 },
+  { id: "stretch-16", name: "(L) Calf wall stretch", seconds: 30 },
+  { id: "stretch-17", name: "(R) Calf wall stretch", seconds: 30 },
+];

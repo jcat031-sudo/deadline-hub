@@ -105,6 +105,7 @@ export interface Settings {
   rewardMinutes: RewardMinutes;
   nextWorkoutDay: WorkoutDay;
   nutritionTargets: NutritionTargets;
+  stretchTransitionSeconds: number;
 }
 
 /** A saved, reusable meal in the user's library. Macros are per single serving. */
@@ -140,6 +141,12 @@ export interface WeightEntry {
   weight: number; // lb
 }
 
+export interface StretchDef {
+  id: string;
+  name: string;
+  seconds: number; // hold duration
+}
+
 export interface AppData {
   courses: Course[];
   deadlines: Deadline[];
@@ -149,5 +156,6 @@ export interface AppData {
   meals: Meal[];
   nutritionLog: NutritionLogEntry[];
   weightLog: WeightEntry[];
+  stretchProgram: StretchDef[];
   settings: Settings;
 }
