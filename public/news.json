@@ -1,23 +1,47 @@
 {
-  "generatedAt": "2026-12-19T03:00:16.599Z",
+  "generatedAt": "2026-12-19T09:29:09.889Z",
   "items": [
     {
-      "title": "Anthropic expands Claude safeguards, to block pretraining research",
+      "title": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
+      "link": "https://www.investing.com/news/stock-market-news/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls-5096015",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-19T08:24:38.000Z"
+    },
+    {
+      "title": "What is the revenue and earnings potential for Tesla from FSD EU adoption",
+      "link": "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-19T07:49:18.000Z"
+    },
+    {
+      "title": "Taiwan’s record AI fundraising boom faces growing risks in 2027",
+      "link": "https://www.investing.com/news/stock-market-news/taiwans-record-ai-fundraising-boom-faces-growing-risks-in-2027-5096286",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-19T07:10:56.000Z"
+    },
+    {
+      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+      "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-19T06:00:01.000Z"
+    },
+    {
+      "title": "Anthropic expands Claude safeguards on AI research",
       "link": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
       "source": "Investing.com",
-      "publishedAt": "2026-12-19T02:30:20.000Z"
+      "publishedAt": "2026-12-19T05:24:20.000Z"
+    },
+    {
+      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-19T04:28:46.000Z"
     },
     {
       "title": "Rising Cybersecurity spending: How much does Indian IT benefit?",
       "link": "https://www.investing.com/news/stock-market-news/rising-cybersecurity-spending-how-much-does-indian-it-benefit-5096091",
       "source": "Investing.com",
       "publishedAt": "2026-12-19T02:24:59.000Z"
-    },
-    {
-      "title": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
-      "link": "https://www.investing.com/news/stock-market-news/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls-5096015",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-19T01:18:35.000Z"
     },
     {
       "title": "Vietnam’s Vietjet to take delivery of 14 new Airbus, Boeing aircraft over 2 weeks",
@@ -62,28 +86,10 @@
       "publishedAt": "2026-12-18T23:42:20.000Z"
     },
     {
-      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-      "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-18T23:35:23.000Z"
-    },
-    {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "publishedAt": "2026-12-18T23:32:00.000Z"
-    },
-    {
-      "title": "Nvidia board consulted US national security officials before Huang’s return",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-18T23:30:37.000Z"
-    },
-    {
-      "title": "US agrees to extend Trump tariff refunds for smaller importers",
-      "link": "https://www.investing.com/news/stock-market-news/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-5095546",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-18T23:19:15.000Z"
     },
     {
       "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
@@ -174,12 +180,6 @@
       "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "publishedAt": "2026-12-18T20:47:00.000Z"
-    },
-    {
-      "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-18T20:06:55.000Z"
     }
   ]
 }
