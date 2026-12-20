@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-20T17:35:38.550Z",
+  "generatedAt": "2026-12-20T20:53:49.381Z",
   "items": [
+    {
+      "title": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
+      "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-20T20:45:23.000Z"
+    },
+    {
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-20T20:06:14.000Z"
+    },
+    {
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-20T20:00:26.000Z"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-20T19:30:58.000Z"
+    },
+    {
+      "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+      "link": "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-20T19:06:20.000Z"
+    },
+    {
+      "title": "Nvidia to help develop research centre with Israel’s Sheba medical center",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-20T18:36:25.000Z"
+    },
+    {
+      "title": "3 big things we're watching in the holiday-shortened trading week ahead",
+      "link": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-20T18:18:35.000Z"
+    },
+    {
+      "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+      "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-20T18:18:29.000Z"
+    },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
@@ -18,6 +66,12 @@
       "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "publishedAt": "2026-12-20T16:45:00.000Z"
+    },
+    {
+      "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
+      "link": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-20T16:30:02.000Z"
     },
     {
       "title": "US Senate rejects Trump’s FTC pick as departing Republicans join Democrats",
@@ -50,12 +104,6 @@
       "publishedAt": "2026-12-20T14:30:01.000Z"
     },
     {
-      "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
-      "link": "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-20T14:18:20.000Z"
-    },
-    {
       "title": "Is Wall Street too bullish for 2027?",
       "link": "https://www.investing.com/news/stock-market-news/is-wall-street-too-bullish-for-2027-5097093",
       "source": "Investing.com",
@@ -86,46 +134,16 @@
       "publishedAt": "2026-12-20T13:08:38.000Z"
     },
     {
-      "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
-      "link": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-20T13:04:02.000Z"
-    },
-    {
-      "title": "Running shoes are booming. Wall Street isn't sold",
-      "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-20T13:00:01.000Z"
-    },
-    {
-      "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
-      "link": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-20T13:00:01.000Z"
-    },
-    {
       "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
       "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "publishedAt": "2026-12-20T13:00:00.000Z"
     },
     {
-      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-      "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-20T12:45:45.000Z"
-    },
-    {
       "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 1.29%",
       "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-129-5097034",
       "source": "Investing.com",
       "publishedAt": "2026-12-20T12:45:04.000Z"
-    },
-    {
-      "title": "New Berkshire buys push its Delta stake above 10%",
-      "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-20T12:30:21.000Z"
     },
     {
       "title": "OpenAI faces harsher demands from lenders, FT reports",
@@ -138,18 +156,6 @@
       "link": "https://www.investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982",
       "source": "Investing.com",
       "publishedAt": "2026-12-20T11:01:29.000Z"
-    },
-    {
-      "title": "Street Calls of the Week",
-      "link": "https://www.investing.com/news/stock-market-news/street-calls-of-the-week-93CH-5095537",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-20T10:00:10.000Z"
-    },
-    {
-      "title": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
-      "link": "https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-anthropic-named-top-pick-microsoft-seen-as-a-dip-buy-5096524",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-20T09:00:10.000Z"
     },
     {
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -174,12 +180,6 @@
       "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "publishedAt": "2026-12-19T19:31:00.000Z"
-    },
-    {
-      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-      "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-19T18:19:58.000Z"
     }
   ]
 }
