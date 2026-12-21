@@ -1,23 +1,53 @@
 {
-  "generatedAt": "2026-12-20T20:53:49.381Z",
+  "generatedAt": "2026-12-21T00:01:27.917Z",
   "items": [
     {
-      "title": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
+      "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+      "link": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-20T23:45:53.000Z"
+    },
+    {
+      "title": "OpenAI halts experimental AI model after agents develop their own goals",
+      "link": "https://www.investing.com/news/stock-market-news/openai-halts-experimental-ai-model-after-agents-develop-their-own-goals-5097322",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-20T23:42:40.000Z"
+    },
+    {
+      "title": "Nike faces uphill battle in China to regain appeal in shifting sportswear market",
+      "link": "https://www.investing.com/news/stock-market-news/nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-5097303",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-20T23:00:22.000Z"
+    },
+    {
+      "title": "SpaceX aborts Starship test flight due to fuel leak",
       "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
       "source": "CNBC",
-      "publishedAt": "2026-12-20T20:45:23.000Z"
+      "publishedAt": "2026-12-20T22:39:30.000Z"
+    },
+    {
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-20T22:36:24.000Z"
+    },
+    {
+      "title": "SpaceX postpones Starship test flight over launchpad glitch",
+      "link": "https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-20T21:42:19.000Z"
+    },
+    {
+      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-20T21:20:03.000Z"
     },
     {
       "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
       "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
       "source": "CNBC",
       "publishedAt": "2026-12-20T20:06:14.000Z"
-    },
-    {
-      "title": "US Senate passes export-control legislation amid Nvidia concerns",
-      "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-20T20:00:26.000Z"
     },
     {
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -104,12 +134,6 @@
       "publishedAt": "2026-12-20T14:30:01.000Z"
     },
     {
-      "title": "Is Wall Street too bullish for 2027?",
-      "link": "https://www.investing.com/news/stock-market-news/is-wall-street-too-bullish-for-2027-5097093",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-20T14:01:42.000Z"
-    },
-    {
       "title": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
       "link": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
       "source": "CNBC",
@@ -128,34 +152,10 @@
       "publishedAt": "2026-12-20T13:26:34.000Z"
     },
     {
-      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-      "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-20T13:08:38.000Z"
-    },
-    {
       "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
       "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "publishedAt": "2026-12-20T13:00:00.000Z"
-    },
-    {
-      "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 1.29%",
-      "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-129-5097034",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-20T12:45:04.000Z"
-    },
-    {
-      "title": "OpenAI faces harsher demands from lenders, FT reports",
-      "link": "https://www.investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-20T12:06:23.000Z"
-    },
-    {
-      "title": "Chinese AI hacking tool fuels surge in attacks on global banks - WSJ",
-      "link": "https://www.investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-20T11:01:29.000Z"
     },
     {
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
