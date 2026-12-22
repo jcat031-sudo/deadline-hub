@@ -1,6 +1,168 @@
 {
-  "generatedAt": "2026-12-21T22:09:47.639Z",
+  "generatedAt": "2026-12-22T03:24:00.915Z",
   "items": [
+    {
+      "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+      "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-22T03:10:35.000Z"
+    },
+    {
+      "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse-5098714",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-22T03:06:26.000Z"
+    },
+    {
+      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+      "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-22T02:53:49.000Z"
+    },
+    {
+      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+      "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-22T02:52:26.000Z"
+    },
+    {
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-22T02:48:32.000Z"
+    },
+    {
+      "title": "Binance Irish holding company reports €2.8 billion pre-tax profit",
+      "link": "https://www.investing.com/news/stock-market-news/binance-irish-holding-company-reports-28-billion-pretax-profit-5099359",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-22T02:45:16.000Z"
+    },
+    {
+      "title": "SpaceX targets historic Starship recovery after Flight 16 booster catch",
+      "link": "https://www.investing.com/news/stock-market-news/spacex-targets-historic-starship-recovery-after-flight-16-booster-catch-5099342",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-22T02:29:49.000Z"
+    },
+    {
+      "title": "543% and counting: Our AI’s best 2026 pick isn’t sold yet. 10 doubles already are",
+      "link": "https://www.investing.com/news/stock-market-news/543-and-counting-our-ais-best-2026-pick-isnt-sold-yet-10-doubles-already-are-5099336",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-22T02:17:30.000Z"
+    },
+    {
+      "title": "Tamron shares plunge 17% after Sony scraps takeover proposal",
+      "link": "https://www.investing.com/news/stock-market-news/tamron-shares-plunge-17-after-sony-scraps-takeover-proposal-5099324",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-22T02:14:21.000Z"
+    },
+    {
+      "title": "Sony pulls bid for Japanese lens maker Tamron",
+      "link": "https://www.investing.com/news/stock-market-news/sony-pulls-bid-for-japanese-lens-maker-tamron-5099270",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-22T01:48:16.000Z"
+    },
+    {
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-22T01:35:00.000Z"
+    },
+    {
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+      "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-22T01:14:14.000Z"
+    },
+    {
+      "title": "FTC sues Roblox, CEO over child safety and privacy",
+      "link": "https://www.investing.com/news/stock-market-news/ftc-suing-roblox-for-misleading-parents-on-child-safety-5098903",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-22T01:00:39.000Z"
+    },
+    {
+      "title": "Crypto exchange Binance reports $3 billion profit in 2025",
+      "link": "https://www.investing.com/news/stock-market-news/crypto-exchange-binance-reports-3-billion-profit-in-2025-5099233",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-22T00:42:21.000Z"
+    },
+    {
+      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-22T00:32:05.000Z"
+    },
+    {
+      "title": "US approves possible sale of 16 Black Hawk helicopters to Canada for $1.3 billion",
+      "link": "https://www.investing.com/news/stock-market-news/us-approves-possible-sale-of-16-black-hawk-helicopters-to-canada-for-13-billion-5099218",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-22T00:18:22.000Z"
+    },
+    {
+      "title": "Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+      "link": "https://www.investing.com/news/stock-market-news/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-5097482",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-22T00:12:22.000Z"
+    },
+    {
+      "title": "Trump Tariffs Look ‘Self-Defeating’ to Leaders in Developing Countries as 84% Say the Levies Made Them Think Worse of the U.S. as an Economic Partner",
+      "link": "https://www.benzinga.com/news/politics/26/12/64363695/trump-tariffs-look-self-defeating-to-leaders-in-developing-countries-as-84-say-the-levies-made-them-think-worse-of-the-u-s-as-an-economic-partner",
+      "source": "Benzinga",
+      "publishedAt": "2026-12-22T00:00:05.000Z"
+    },
+    {
+      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-21T23:45:00.000Z"
+    },
+    {
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-21T23:35:00.000Z"
+    },
+    {
+      "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+      "link": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-21T23:25:01.000Z"
+    },
+    {
+      "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+      "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-21T23:25:00.000Z"
+    },
+    {
+      "title": "Bitcoin on Track for Nearly 50% Drop in 2026 as ETFs, Strategy Buys Stall",
+      "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64363376/bitcoin-on-track-for-nearly-50-drop-in-2026-as-etfs-strategy-buys-stall",
+      "source": "Benzinga",
+      "publishedAt": "2026-12-21T23:04:05.000Z"
+    },
+    {
+      "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
+      "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-21T22:47:00.000Z"
+    },
+    {
+      "title": "Why Lyn Alden Sees Bitcoin Beating 5% Treasuries",
+      "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64363157/why-lyn-alden-sees-bitcoin-beating-5-treasuries",
+      "source": "Benzinga",
+      "publishedAt": "2026-12-21T22:30:09.000Z"
+    },
+    {
+      "title": "Elon Musk Asks 7-Time F1 Champion Lewis Hamilton ‘Where Are They Starving, Bro?’ And Says He Should Spend His Several Hundred Million Dollars Helping",
+      "link": "https://www.benzinga.com/news/26/12/64363156/elon-musk-asks-7-time-f1-champion-lewis-hamilton-where-are-they-starving-bro-and-says-he-should-spend-his-several-hundred-million-dollars-helping",
+      "source": "Benzinga",
+      "publishedAt": "2026-12-21T22:30:06.000Z"
+    },
+    {
+      "title": "Elon Musk Says AI Running on the Sun’s Power Could Be ‘Quadrillions More Than Human’ and He’s Already Building for It in Space",
+      "link": "https://www.benzinga.com/news/26/12/64362922/elon-musk-says-ai-running-on-the-suns-power-could-be-quadrillions-more-than-human-and-hes-already-building-for-it-in-space",
+      "source": "Benzinga",
+      "publishedAt": "2026-12-21T22:15:05.000Z"
+    },
     {
       "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
       "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
@@ -14,172 +176,10 @@
       "publishedAt": "2026-12-21T22:07:00.000Z"
     },
     {
-      "title": "US House approves chips export-control legislation, sends to Trump",
-      "link": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-21T22:00:59.000Z"
-    },
-    {
-      "title": "US Senator Warren urges DOJ scrutiny of Nvidia’s $13 billion Hugging Face acquisition",
-      "link": "https://www.investing.com/news/stock-market-news/us-senator-warren-urges-doj-scrutiny-of-nvidias-13-billion-hugging-face-acquisition-5099010",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-21T21:54:19.000Z"
-    },
-    {
-      "title": "SpaceX launches Starship in bid for first full rocket recovery",
-      "link": "https://www.investing.com/news/stock-market-news/spacex-launches-16th-starship-aiming-for-first-towercatch-of-entire-vehicle-5098905",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-21T21:48:20.000Z"
-    },
-    {
       "title": "Christmas tree indicator points to cautious consumer spending",
       "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
       "source": "CNBC",
       "publishedAt": "2026-12-21T21:47:30.000Z"
-    },
-    {
-      "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
-      "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-21T21:47:00.000Z"
-    },
-    {
-      "title": "US House of Representatives approves chips export-control legislation",
-      "link": "https://www.investing.com/news/stock-market-news/us-house-of-representatives-approves-chips-exportcontrol-legislation-5098987",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-21T21:44:19.000Z"
-    },
-    {
-      "title": "Nvidia’s troubles spur shareholder push for boardroom changes",
-      "link": "https://www.investing.com/news/stock-market-news/nvidias-troubles-spur-shareholder-push-for-boardroom-changes-5097787",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-21T21:44:06.000Z"
-    },
-    {
-      "title": "California sues DraftKings, accuses it of running illegal sports gambling platform",
-      "link": "https://www.investing.com/news/stock-market-news/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform-5098775",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-21T21:43:50.000Z"
-    },
-    {
-      "title": "Senate Democrat Cantwell raises concerns about proposed US railroad merger",
-      "link": "https://www.investing.com/news/stock-market-news/senate-democrat-cantwell-raises-concerns-about-proposed-us-railroad-merger-5098931",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-21T21:42:54.000Z"
-    },
-    {
-      "title": "Powerfleet stock drops after CEO Steve Towe announces departure",
-      "link": "https://www.investing.com/news/stock-market-news/powerfleet-stock-drops-after-ceo-steve-towe-announces-departure-5098971",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-21T21:37:54.000Z"
-    },
-    {
-      "title": "Musk, SpaceX begin distributing shares to millions of children in US",
-      "link": "https://www.investing.com/news/stock-market-news/musk-spacex-begin-distributing-shares-to-millions-of-children-in-us-5098970",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-21T21:36:54.000Z"
-    },
-    {
-      "title": "KLX Energy Services stock jumps after $10M share buyback approval",
-      "link": "https://www.investing.com/news/stock-market-news/klx-energy-services-stock-jumps-after-10m-share-buyback-approval-5098968",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-21T21:35:24.000Z"
-    },
-    {
-      "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-      "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-21T21:32:00.000Z"
-    },
-    {
-      "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-      "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-21T21:30:00.000Z"
-    },
-    {
-      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
-      "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-21T21:13:10.000Z"
-    },
-    {
-      "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-      "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-21T21:07:17.000Z"
-    },
-    {
-      "title": "Capital One to buy Cars.com for about $993 million",
-      "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-21T21:05:55.000Z"
-    },
-    {
-      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-      "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-21T21:04:44.000Z"
-    },
-    {
-      "title": "Warren Buffett Said Elon Musk Was Dedicated to ‘Solving the Impossible’ but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway",
-      "link": "https://www.benzinga.com/news/26/12/64358331/warren-buffett-said-elon-musk-was-dedicated-to-solving-the-impossible-but-never-bought-tesla-stock-and-wound-up-with-a-sliver-of-spacex-anyway",
-      "source": "Benzinga",
-      "publishedAt": "2026-12-21T20:15:05.000Z"
-    },
-    {
-      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-21T20:15:00.000Z"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-      "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-21T20:09:14.000Z"
-    },
-    {
-      "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-      "link": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-21T20:06:21.000Z"
-    },
-    {
-      "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
-      "link": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-21T20:03:45.000Z"
-    },
-    {
-      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-21T20:00:00.000Z"
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-21T20:00:00.000Z"
-    },
-    {
-      "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
-      "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-21T19:52:12.000Z"
-    },
-    {
-      "title": "Santa Rally Watchlist: 5 Nasdaq 100 Stocks Primed for a Holiday Bounce",
-      "link": "https://www.benzinga.com/markets/equities/26/12/64357124/santa-rally-watchlist-5-nasdaq-100-stocks-primed-for-a-holiday-bounce",
-      "source": "Benzinga",
-      "publishedAt": "2026-12-21T19:47:38.000Z"
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-21T19:30:00.000Z"
     }
   ]
 }
