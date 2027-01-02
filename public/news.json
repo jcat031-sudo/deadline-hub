@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2027-01-01T22:33:20.492Z",
+  "generatedAt": "2027-01-02T02:59:04.974Z",
   "items": [
     {
-      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-      "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2027-01-02T02:26:00.000Z"
+    },
+    {
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "source": "CNBC",
-      "publishedAt": "2027-01-01T21:01:48.000Z"
+      "publishedAt": "2027-01-02T01:47:44.000Z"
+    },
+    {
+      "title": "JetBlue flight lands in Florida with nose gear up",
+      "link": "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
+      "source": "Investing.com",
+      "publishedAt": "2027-01-01T23:54:05.000Z"
     },
     {
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
@@ -128,12 +140,6 @@
       "publishedAt": "2027-01-01T15:45:08.000Z"
     },
     {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2027-01-01T15:45:00.000Z"
-    },
-    {
       "title": "Bitcoin Bears Could Fuel a 'Marvelous Squeeze' in Early 2027: K33",
       "link": "https://www.benzinga.com/crypto/cryptocurrency/26/01/64547937/bitcoin-bears-could-fuel-a-marvelous-squeeze-in-early-2027-k33",
       "source": "Benzinga",
@@ -164,22 +170,16 @@
       "publishedAt": "2027-01-01T11:30:21.000Z"
     },
     {
-      "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
-      "link": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
-      "source": "Investing.com",
-      "publishedAt": "2027-01-01T11:00:16.000Z"
-    },
-    {
-      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-      "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-      "source": "CNBC",
-      "publishedAt": "2027-01-01T08:05:30.000Z"
-    },
-    {
       "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
       "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
       "source": "CNBC",
       "publishedAt": "2027-01-01T05:01:01.000Z"
+    },
+    {
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-31T23:22:08.000Z"
     }
   ]
 }
